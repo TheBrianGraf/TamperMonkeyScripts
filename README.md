@@ -21,6 +21,24 @@ Hides pinned posts in all X Pro / TweetDeck columns so the newest tweets always 
 - `https://pro.x.com`
 - `https://tweetdeck.twitter.com`
 
+### LinkedIn Analytics Exporter
+
+**File:** `LinkedIn-Analytics-Exporter.user.js`
+
+Adds date pickers directly into the LinkedIn navbar so you can export your creator analytics as an XLSX file with one click — from any LinkedIn page.
+
+**How it works:**
+
+- Injects a compact date-range picker (From / To) into the LinkedIn navigation bar
+- Clicking **Export** navigates to the analytics page with the chosen date range and automatically triggers the native Export button
+- Intercepts LinkedIn's `window.open` download call so the file downloads in the background without navigating away from the page
+- Stays in sync with the URL parameters when you're already on the analytics page
+- Handles LinkedIn's SPA navigation so the panel persists as you browse
+
+**Supported sites:**
+
+- `https://www.linkedin.com`
+
 ## Installation
 
 1. Install the [Tampermonkey](https://www.tampermonkey.net/) browser extension
