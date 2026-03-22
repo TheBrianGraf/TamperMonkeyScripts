@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git add README.md xpro-hide-pinned-posts.user.js)",
+      "Bash(git commit:*)",
+      "Bash(git push)"
+    ]
+  }
+}
